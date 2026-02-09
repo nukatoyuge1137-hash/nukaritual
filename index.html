@@ -1,0 +1,1904 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ヌカリチュアル | ぬかとゆげ – 京丹後発、フルコースの温浴体験</title>
+<meta name="description" content="プロのアテンドで温浴を「アラカルト」から「フルコース」へ。京都・京丹後の温浴施設「ぬかとゆげ」が贈る、完全オフと深い睡眠へ導く4時間の没入型温浴体験。">
+<style>
+/* ========================================
+   RESET & BASE
+   ======================================== */
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --color-bg: #FAF8F5;
+  --color-bg-warm: #F5F0EA;
+  --color-bg-dark: #2C2A26;
+  --color-bg-accent: #3D3930;
+  --color-text: #2C2A26;
+  --color-text-light: #6B6560;
+  --color-text-on-dark: #F5F0EA;
+  --color-text-muted-dark: #A89F94;
+  --color-gold: #B8965A;
+  --color-gold-light: #D4B87A;
+  --color-green-deep: #4A5D4A;
+  --color-green-soft: #7A8F72;
+  --color-border: #E0D8CE;
+  --color-border-dark: #4A453E;
+  --font-serif: "Noto Serif JP", "Yu Mincho", "游明朝", YuMincho, "Hiragino Mincho ProN", serif;
+  --font-sans: "Noto Sans JP", "Yu Gothic", "游ゴシック", YuGothic, "Hiragino Sans", sans-serif;
+  --section-padding: clamp(80px, 10vw, 140px);
+  --content-width: 900px;
+  --content-width-wide: 1100px;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.9;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* ========================================
+   TYPOGRAPHY
+   ======================================== */
+.t-serif { font-family: var(--font-serif); }
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* ========================================
+   UTILITIES
+   ======================================== */
+.container {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 40px);
+}
+
+.container--wide {
+  max-width: var(--content-width-wide);
+  margin: 0 auto;
+  padding: 0 clamp(20px, 5vw, 40px);
+}
+
+.text-center { text-align: center; }
+.text-gold { color: var(--color-gold); }
+
+.section-label {
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.section-label--light {
+  color: var(--color-gold-light);
+}
+
+.divider {
+  width: 40px;
+  height: 1px;
+  background: var(--color-gold);
+  margin: 40px auto;
+}
+
+.divider--left {
+  margin-left: 0;
+}
+
+/* ========================================
+   IMAGE PLACEHOLDERS
+   ======================================== */
+.image-placeholder {
+  background: linear-gradient(135deg, #E8E2DA 0%, #D6CEC4 100%);
+  border: 2px dashed var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--color-text-light);
+  font-size: 0.85rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.image-placeholder::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 48px;
+  border: 2px solid var(--color-text-light);
+  border-radius: 50%;
+  position: relative;
+}
+
+.image-placeholder::after {
+  content: "📷 ここに画像が必要";
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--color-text-light);
+}
+
+.image-placeholder .placeholder-note {
+  font-size: 0.75rem;
+  color: var(--color-gold);
+  font-style: italic;
+  position: absolute;
+  bottom: 12px;
+  text-align: center;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.image-placeholder--hero {
+  height: 100vh;
+  min-height: 600px;
+}
+
+.image-placeholder--large {
+  height: clamp(350px, 50vw, 550px);
+  border-radius: 4px;
+}
+
+.image-placeholder--medium {
+  height: clamp(250px, 35vw, 400px);
+  border-radius: 4px;
+}
+
+.image-placeholder--small {
+  height: clamp(200px, 28vw, 300px);
+  border-radius: 4px;
+}
+
+/* ========================================
+   SECTION: HERO / FIRST VIEW
+   ======================================== */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: var(--color-bg-dark);
+  color: var(--color-text-on-dark);
+  overflow: hidden;
+}
+
+.hero__bg-placeholder {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #3D3930 0%, #2C2A26 40%, #1A1816 100%);
+  opacity: 0.95;
+  z-index: 1;
+}
+
+.hero__bg-note {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 2;
+  background: rgba(184, 150, 90, 0.15);
+  border: 1px dashed var(--color-gold);
+  padding: 10px 16px;
+  font-size: 0.72rem;
+  color: var(--color-gold-light);
+  border-radius: 4px;
+  max-width: 300px;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 3;
+  max-width: 700px;
+  padding: 0 30px;
+}
+
+.hero__eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.68rem;
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  color: var(--color-gold-light);
+  margin-bottom: 30px;
+  font-weight: 400;
+}
+
+.hero__title {
+  font-size: clamp(1.6rem, 4vw, 2.8rem);
+  font-weight: 300;
+  line-height: 1.6;
+  margin-bottom: 24px;
+  letter-spacing: 0.06em;
+}
+
+.hero__title em {
+  font-style: normal;
+  color: var(--color-gold-light);
+}
+
+.hero__subtitle {
+  font-family: var(--font-serif);
+  font-size: clamp(0.9rem, 1.8vw, 1.05rem);
+  line-height: 1.9;
+  color: var(--color-text-muted-dark);
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.hero__badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 20px;
+  margin-bottom: 48px;
+}
+
+.hero__badge {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--color-text-muted-dark);
+  border: 1px solid var(--color-border-dark);
+  padding: 6px 16px;
+  border-radius: 2px;
+  font-weight: 400;
+}
+
+/* ========================================
+   CTA BUTTON
+   ======================================== */
+.cta-button {
+  display: inline-block;
+  font-family: var(--font-sans);
+  font-size: 0.82rem;
+  letter-spacing: 0.15em;
+  padding: 16px 48px;
+  border: 1px solid var(--color-gold);
+  color: var(--color-gold-light);
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  text-align: center;
+}
+
+.cta-button:hover {
+  background: var(--color-gold);
+  color: var(--color-bg-dark);
+}
+
+.cta-button--filled {
+  background: var(--color-gold);
+  color: var(--color-bg-dark);
+  border-color: var(--color-gold);
+}
+
+.cta-button--filled:hover {
+  background: var(--color-gold-light);
+  border-color: var(--color-gold-light);
+}
+
+.cta-button--dark {
+  border-color: var(--color-text);
+  color: var(--color-text);
+}
+
+.cta-button--dark:hover {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+.cta-note {
+  font-size: 0.72rem;
+  color: var(--color-text-light);
+  margin-top: 14px;
+}
+
+.cta-note--light {
+  color: var(--color-text-muted-dark);
+}
+
+/* ========================================
+   SECTION: EMPATHY (Before)
+   ======================================== */
+.section-empathy {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg);
+}
+
+.empathy__lead {
+  font-family: var(--font-serif);
+  font-size: clamp(1.15rem, 2.5vw, 1.45rem);
+  line-height: 2;
+  margin-bottom: 50px;
+  font-weight: 300;
+  color: var(--color-text);
+}
+
+.empathy__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.empathy__item {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--color-border);
+  font-family: var(--font-serif);
+  font-size: clamp(0.95rem, 1.8vw, 1.08rem);
+  line-height: 1.8;
+  color: var(--color-text);
+  position: relative;
+  padding-left: 24px;
+}
+
+.empathy__item::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--color-gold);
+}
+
+.empathy__item:first-child {
+  border-top: 1px solid var(--color-border);
+}
+
+/* ========================================
+   SECTION: CONCEPT
+   ======================================== */
+.section-concept {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-dark);
+  color: var(--color-text-on-dark);
+}
+
+.concept__heading {
+  font-size: clamp(1.4rem, 3.2vw, 2.2rem);
+  line-height: 1.7;
+  margin-bottom: 40px;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+}
+
+.concept__heading em {
+  font-style: normal;
+  color: var(--color-gold-light);
+}
+
+.concept__body {
+  font-size: clamp(0.88rem, 1.5vw, 0.95rem);
+  line-height: 2.1;
+  color: var(--color-text-muted-dark);
+  max-width: 720px;
+}
+
+.concept__body p + p {
+  margin-top: 28px;
+}
+
+.concept__columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  margin-top: 70px;
+}
+
+@media (max-width: 768px) {
+  .concept__columns {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}
+
+/* ========================================
+   SECTION: AFTER (目指す状態)
+   ======================================== */
+.section-after {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-warm);
+}
+
+.after__heading {
+  font-size: clamp(1.3rem, 2.8vw, 1.9rem);
+  line-height: 1.7;
+  margin-bottom: 60px;
+  font-weight: 300;
+}
+
+.after__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+
+@media (max-width: 768px) {
+  .after__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.after__card {
+  padding: 36px;
+  background: rgba(255,255,255,0.6);
+  border-radius: 4px;
+  border-left: 3px solid var(--color-gold);
+}
+
+.after__card-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  margin-bottom: 12px;
+  color: var(--color-text);
+}
+
+.after__card-body {
+  font-size: 0.88rem;
+  line-height: 1.9;
+  color: var(--color-text-light);
+}
+
+.after__note {
+  font-size: 0.75rem;
+  color: var(--color-text-light);
+  margin-top: 50px;
+}
+
+/* ========================================
+   SECTION: WHY (なぜ、それが起きるのか)
+   ======================================== */
+.section-why {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg);
+}
+
+.why__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 60px;
+  font-weight: 300;
+}
+
+.why__items {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.why__item {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 24px;
+  padding: 36px 0;
+  border-bottom: 1px solid var(--color-border);
+  align-items: start;
+}
+
+.why__item:first-child {
+  border-top: 1px solid var(--color-border);
+}
+
+.why__number {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  font-weight: 300;
+  line-height: 1;
+  padding-top: 4px;
+}
+
+.why__item-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  margin-bottom: 10px;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.why__item-body {
+  font-size: 0.88rem;
+  line-height: 2;
+  color: var(--color-text-light);
+}
+
+@media (max-width: 600px) {
+  .why__item {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+  .why__number {
+    font-size: 1.2rem;
+  }
+}
+
+/* ========================================
+   SECTION: HIGHLIGHT (疑似体験)
+   ======================================== */
+.section-highlight {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-dark);
+  color: var(--color-text-on-dark);
+}
+
+.highlight__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.highlight__intro {
+  font-size: 0.88rem;
+  color: var(--color-text-muted-dark);
+  margin-bottom: 60px;
+  line-height: 1.9;
+}
+
+.highlight__scene {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 60px;
+  align-items: center;
+}
+
+.highlight__scene:nth-child(even) {
+  direction: rtl;
+}
+
+.highlight__scene:nth-child(even) > * {
+  direction: ltr;
+}
+
+.highlight__scene-text {
+  padding: 20px 0;
+}
+
+.highlight__scene-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  margin-bottom: 16px;
+  color: var(--color-text-on-dark);
+  line-height: 1.6;
+}
+
+.highlight__scene-body {
+  font-size: 0.88rem;
+  line-height: 2;
+  color: var(--color-text-muted-dark);
+}
+
+.highlight__scene-body .voice {
+  display: block;
+  margin-top: 16px;
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-gold-light);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .highlight__scene,
+  .highlight__scene:nth-child(even) {
+    grid-template-columns: 1fr;
+    direction: ltr;
+    gap: 24px;
+  }
+}
+
+/* ========================================
+   SECTION: INCLUDES (含まれるもの)
+   ======================================== */
+.section-includes {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-warm);
+}
+
+.includes__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 60px;
+  font-weight: 300;
+}
+
+.includes__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+@media (max-width: 768px) {
+  .includes__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .includes__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.includes__item {
+  text-align: center;
+  padding: 32px 20px;
+  background: rgba(255,255,255,0.5);
+  border-radius: 4px;
+}
+
+.includes__item-icon {
+  font-size: 1.6rem;
+  margin-bottom: 14px;
+  color: var(--color-green-deep);
+}
+
+.includes__item-title {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+
+.includes__item-body {
+  font-size: 0.78rem;
+  line-height: 1.8;
+  color: var(--color-text-light);
+}
+
+.includes__not {
+  margin-top: 40px;
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+}
+
+/* ========================================
+   SECTION: FLOW (当日の流れ)
+   ======================================== */
+.section-flow {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg);
+}
+
+.flow__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  font-weight: 300;
+}
+
+.flow__intro {
+  font-size: 0.88rem;
+  color: var(--color-text-light);
+  margin-bottom: 60px;
+  line-height: 1.9;
+}
+
+.flow__timeline {
+  position: relative;
+  padding-left: 40px;
+}
+
+.flow__timeline::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: var(--color-gold);
+  opacity: 0.4;
+}
+
+.flow__step {
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.flow__step:last-child {
+  padding-bottom: 0;
+}
+
+.flow__step::before {
+  content: "";
+  position: absolute;
+  left: -34px;
+  top: 6px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-gold);
+}
+
+.flow__step-title {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  margin-bottom: 8px;
+  color: var(--color-text);
+}
+
+.flow__step-body {
+  font-size: 0.85rem;
+  line-height: 1.9;
+  color: var(--color-text-light);
+}
+
+.flow__note {
+  margin-top: 50px;
+  padding: 24px 28px;
+  background: var(--color-bg-warm);
+  border-radius: 4px;
+  font-size: 0.82rem;
+  line-height: 1.9;
+  color: var(--color-text-light);
+}
+
+/* ========================================
+   SECTION: VOICES (体験者の声)
+   ======================================== */
+.section-voices {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-dark);
+  color: var(--color-text-on-dark);
+}
+
+.voices__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 60px;
+  font-weight: 300;
+}
+
+.voices__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+}
+
+@media (max-width: 768px) {
+  .voices__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.voice-card {
+  padding: 36px;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid var(--color-border-dark);
+  border-radius: 4px;
+}
+
+.voice-card__quote {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  line-height: 2;
+  color: var(--color-text-on-dark);
+  margin-bottom: 18px;
+  position: relative;
+  padding-left: 20px;
+}
+
+.voice-card__quote::before {
+  content: """;
+  position: absolute;
+  left: 0;
+  top: -6px;
+  font-size: 1.8rem;
+  color: var(--color-gold);
+  line-height: 1;
+}
+
+.voice-card__meta {
+  font-size: 0.75rem;
+  color: var(--color-text-muted-dark);
+}
+
+/* ========================================
+   SECTION: TRUST (信頼の根拠)
+   ======================================== */
+.section-trust {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg);
+}
+
+.trust__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 60px;
+  font-weight: 300;
+}
+
+.trust__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+}
+
+@media (max-width: 768px) {
+  .trust__grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+.trust__item {
+  text-align: center;
+  padding: 40px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.trust__item-label {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  color: var(--color-gold);
+  margin-bottom: 14px;
+  font-weight: 500;
+}
+
+.trust__item-title {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+
+.trust__item-body {
+  font-size: 0.78rem;
+  line-height: 1.8;
+  color: var(--color-text-light);
+}
+
+.trust__media {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.trust__media-label {
+  font-size: 0.72rem;
+  color: var(--color-text-light);
+  letter-spacing: 0.1em;
+  margin-bottom: 16px;
+}
+
+.trust__media-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 28px;
+  font-family: var(--font-serif);
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+}
+
+/* ========================================
+   SECTION: PRICE
+   ======================================== */
+.section-price {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-warm);
+}
+
+.price__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 50px;
+  font-weight: 300;
+}
+
+.price__card {
+  max-width: 600px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 4px;
+  padding: 48px 40px;
+  text-align: center;
+  border: 1px solid var(--color-border);
+}
+
+.price__amount {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  color: var(--color-text);
+  font-weight: 300;
+  margin-bottom: 8px;
+}
+
+.price__amount span {
+  font-size: 0.5em;
+  color: var(--color-text-light);
+}
+
+.price__tax {
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+  margin-bottom: 28px;
+}
+
+.price__details {
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  line-height: 2.2;
+  margin-bottom: 28px;
+}
+
+.price__details li::before {
+  content: "・";
+  color: var(--color-gold);
+}
+
+.price__payment {
+  font-size: 0.78rem;
+  color: var(--color-text-light);
+  padding-top: 20px;
+  border-top: 1px solid var(--color-border);
+}
+
+/* ========================================
+   SECTION: CONSULTATION CTA
+   ======================================== */
+.section-cta {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-dark);
+  color: var(--color-text-on-dark);
+}
+
+.cta__heading {
+  font-size: clamp(1.3rem, 2.8vw, 1.9rem);
+  line-height: 1.7;
+  margin-bottom: 24px;
+  font-weight: 300;
+}
+
+.cta__body {
+  font-size: 0.9rem;
+  line-height: 2;
+  color: var(--color-text-muted-dark);
+  margin-bottom: 40px;
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta__steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  margin-bottom: 50px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (max-width: 600px) {
+  .cta__steps {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+.cta__step {
+  text-align: center;
+}
+
+.cta__step-number {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--color-gold);
+  margin-bottom: 10px;
+}
+
+.cta__step-title {
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+.cta__step-body {
+  font-size: 0.75rem;
+  color: var(--color-text-muted-dark);
+  line-height: 1.7;
+}
+
+/* ========================================
+   SECTION: FAQ
+   ======================================== */
+.section-faq {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg);
+}
+
+.faq__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 50px;
+  font-weight: 300;
+}
+
+.faq__item {
+  padding: 28px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.faq__item:first-child {
+  border-top: 1px solid var(--color-border);
+}
+
+.faq__q {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+  color: var(--color-text);
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.faq__q::before {
+  content: "Q.";
+  color: var(--color-gold);
+  font-weight: 500;
+  flex-shrink: 0;
+}
+
+.faq__a {
+  font-size: 0.85rem;
+  line-height: 2;
+  color: var(--color-text-light);
+  padding-left: 28px;
+}
+
+/* ========================================
+   SECTION: CLOSING
+   ======================================== */
+.section-closing {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-dark);
+  color: var(--color-text-on-dark);
+}
+
+.closing__body {
+  font-family: var(--font-serif);
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  line-height: 2.2;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  color: var(--color-text-muted-dark);
+  margin-bottom: 48px;
+}
+
+.closing__body em {
+  font-style: normal;
+  color: var(--color-text-on-dark);
+}
+
+/* ========================================
+   FOOTER
+   ======================================== */
+.site-footer {
+  padding: 40px 0;
+  background: #1A1816;
+  color: var(--color-text-muted-dark);
+  font-size: 0.72rem;
+  text-align: center;
+  letter-spacing: 0.08em;
+}
+
+.site-footer a {
+  color: var(--color-gold);
+}
+
+/* ========================================
+   SECTION: COMPARISON (差別化)
+   ======================================== */
+.section-compare {
+  padding: var(--section-padding) 0;
+  background: var(--color-bg-warm);
+}
+
+.compare__heading {
+  font-size: clamp(1.2rem, 2.5vw, 1.7rem);
+  line-height: 1.7;
+  margin-bottom: 50px;
+  font-weight: 300;
+}
+
+.compare__table-wrap {
+  overflow-x: auto;
+}
+
+.compare__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+  min-width: 600px;
+}
+
+.compare__table th,
+.compare__table td {
+  padding: 18px 20px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.compare__table th {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  color: var(--color-text-light);
+  width: 25%;
+}
+
+.compare__table td:last-child {
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.compare__table thead th {
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--color-gold);
+  padding-bottom: 14px;
+  border-bottom: 2px solid var(--color-gold);
+}
+
+.compare__table thead th:last-child {
+  color: var(--color-text);
+}
+
+.compare__table tbody td {
+  line-height: 1.8;
+  color: var(--color-text-light);
+}
+
+.compare__table tbody td:last-child {
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+/* ========================================
+   RESPONSIVE FINE-TUNE
+   ======================================== */
+@media (max-width: 600px) {
+  .hero__badges {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@200;300;400;500&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- ============================================
+     HERO / FIRST VIEW
+     ============================================ -->
+<section class="hero">
+  <div class="hero__bg-placeholder"></div>
+  <div class="hero__bg-note">📷 ここに画像が必要：京丹後の自然 or ぬかとゆげの空間を感じさせるメインビジュアル（全画面背景）</div>
+  <div class="hero__content">
+    <p class="hero__eyebrow">nukaritual — by ぬかとゆげ</p>
+    <h1 class="hero__title">
+      温浴を、<em>「フルコース」</em>へ。
+    </h1>
+    <p class="hero__subtitle">
+      プロのアテンドで、完全オフと深い睡眠へ導く4時間。<br>
+      京都・京丹後から、一人では届かない温浴体験の高みへ。
+    </p>
+    <div class="hero__badges">
+      <span class="hero__badge">サウナシュラン 2023 受賞</span>
+      <span class="hero__badge">日本サウナ学会 学術大賞 2024</span>
+      <span class="hero__badge">現役医師が経営・監修</span>
+    </div>
+    <a href="#cta-section" class="cta-button">まずは詳細を受け取る</a>
+    <p class="cta-note cta-note--light">Lステップ登録後、オンライン面談のご案内をお届けします</p>
+  </div>
+</section>
+
+<!-- ============================================
+     EMPATHY — こんな方へ
+     ============================================ -->
+<section class="section-empathy">
+  <div class="container">
+    <p class="section-label">For You</p>
+    <p class="empathy__lead">
+      頭が、止まらない。<br>
+      休んでいるはずなのに、<br>
+      回復した気がしない。
+    </p>
+    <ul class="empathy__list">
+      <li class="empathy__item">
+        寝ても回復しない。朝からもう疲れている
+      </li>
+      <li class="empathy__item">
+        頭がずっとONで、静かになる瞬間がない
+      </li>
+      <li class="empathy__item">
+        判断が重い日が増えた。決めるのがしんどい
+      </li>
+      <li class="empathy__item">
+        休み方が下手になった。上手にオフれない
+      </li>
+      <li class="empathy__item">
+        サウナや温浴はマンネリ化。深く整いきれない
+      </li>
+      <li class="empathy__item">
+        体験の"構成"や"背景"まで味わえるものが好き
+      </li>
+    </ul>
+    <div class="divider divider--left" style="margin-top:50px;"></div>
+    <p style="font-size: 0.82rem; color: var(--color-text-light); line-height: 1.9;">
+      もし一つでも当てはまるなら、<br>
+      このページを最後までお読みください。
+    </p>
+  </div>
+</section>
+
+<!-- ============================================
+     IMAGE BREAK 1
+     ============================================ -->
+<div class="image-placeholder image-placeholder--large" style="border-radius: 0; border-left: none; border-right: none;">
+  <span class="placeholder-note">推奨：京丹後の静かな風景、または施設の外観。「余白の空気感」が伝わるカット</span>
+</div>
+
+<!-- ============================================
+     CONCEPT — ヌカリチュアルとは
+     ============================================ -->
+<section class="section-concept">
+  <div class="container">
+    <p class="section-label section-label--light">What is nukaritual</p>
+    <h2 class="concept__heading">
+      温浴体験を、<br>
+      <em>「アラカルト」</em>から<em>「フルコース」</em>へ。
+    </h2>
+    <div class="concept__body">
+      <p>
+        サウナに行く。湯船に浸かる。水風呂に入る。<br>
+        温浴体験は、自由に選べるアラカルトでも十分に楽しい。
+      </p>
+      <p>
+        けれど——<br>
+        温冷の順番、負荷のかけ方、休憩とクールダウンの間合い。<br>
+        それらすべてを<em>プロが設計して導く</em>と、到達点は別物になります。
+      </p>
+      <p>
+        ヌカリチュアルは、4時間のフルアテンドで<br>
+        あなたを"完全オフ"へ導く、<em>フルコースの温浴体験</em>です。
+      </p>
+      <p>
+        一人では辿り着けないレベルの心地よさとリラックスを、<br>
+        心地よさを損なわずに、引き出すことを目指します。
+      </p>
+    </div>
+
+    <div class="concept__columns">
+      <div class="image-placeholder image-placeholder--medium" style="border-color: var(--color-border-dark);">
+        <span class="placeholder-note">推奨：プライベートサウナ室（のこせっと or イーフレスサー）の空間カット</span>
+      </div>
+      <div style="padding: 20px 0;">
+        <p class="section-label section-label--light">The Difference</p>
+        <p style="font-family: var(--font-serif); font-size: 1.05rem; line-height: 2; color: var(--color-text-on-dark); margin-bottom: 20px;">
+          "選ばなくていい"という贅沢。
+        </p>
+        <p style="font-size: 0.85rem; line-height: 2; color: var(--color-text-muted-dark);">
+          自分で次を決めた瞬間、脳は仕事に戻ります。<br>
+          ヌカリチュアルでは、順番も休憩もすべてプロが設計。<br>
+          あなたは、ただ委ねるだけ。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     AFTER — 体験後に目指す状態
+     ============================================ -->
+<section class="section-after">
+  <div class="container">
+    <p class="section-label">After the Experience</p>
+    <h2 class="after__heading">
+      体験の、その先にあるもの。
+    </h2>
+    <div class="after__grid">
+      <div class="after__card">
+        <h3 class="after__card-title">バシッと"オフモード"に切り替わる</h3>
+        <p class="after__card-body">
+          京丹後への移動で日常と離れ、4時間のフルアテンドで戦闘モードの張りが緩む。「今日はここまで」と思える境界線が、自然に引かれます。
+        </p>
+      </div>
+      <div class="after__card">
+        <h3 class="after__card-title">深く眠り、翌朝の判断が冴える</h3>
+        <p class="after__card-body">
+          心地よい負荷が体に溜まり、ベッドに入ってからの"脳内会議"が短くなる。翌朝は泥のように眠って、スパッと起きる感覚を目指します。
+        </p>
+      </div>
+      <div class="after__card">
+        <h3 class="after__card-title">体の芯からの温かさが続く</h3>
+        <p class="after__card-body">
+          サウナ、ウィスキング、そして締めの酵素風呂。連続する温浴で深部体温が上がり、骨の髄まで温まった感覚が帰り道まで続きます。
+        </p>
+      </div>
+      <div class="after__card">
+        <h3 class="after__card-title">"あっという間"の4時間</h3>
+        <p class="after__card-body">
+          気づいたら終わっていた。その感覚こそ、没入できていた証。マンネリとは無縁の、記憶に残る温浴体験をお届けします。
+        </p>
+      </div>
+    </div>
+    <p class="after__note">※ 感じ方には個人差があります。</p>
+  </div>
+</section>
+
+<!-- ============================================
+     IMAGE BREAK 2
+     ============================================ -->
+<div class="image-placeholder image-placeholder--large" style="border-radius: 0; border-left: none; border-right: none;">
+  <span class="placeholder-note">推奨：ウィスキングの施術シーン、または地産地消のウィスクを手に持つスタッフのカット</span>
+</div>
+
+<!-- ============================================
+     WHY — なぜ、それが起きるのか
+     ============================================ -->
+<section class="section-why">
+  <div class="container">
+    <p class="section-label">The Mechanism</p>
+    <h2 class="why__heading">
+      なぜ、一人では届かない<br>
+      体験が起きるのか。
+    </h2>
+    <div class="why__items">
+      <div class="why__item">
+        <div class="why__number">01</div>
+        <div>
+          <h3 class="why__item-title">交感神経から副交感神経へ、"切り替える順番"の設計</h3>
+          <p class="why__item-body">
+            温冷交代と休憩を、プロが"気持ちよさ"を保ったまま設計することで、戦闘モードの張りっぱなしから離れやすい状態を作ります。我慢や根性ではなく、心地よさの中で自律神経のスイッチングが起きやすい環境を整えます。
+          </p>
+        </div>
+      </div>
+      <div class="why__item">
+        <div class="why__number">02</div>
+        <div>
+          <h3 class="why__item-title">マイルドなのに深く入る、ウィスキング</h3>
+          <p class="why__item-body">
+            ハードな入り方をしなくても、有資格スタッフによる施術で効率的に温まります。京丹後の地産地消ウィスクが肌に触れるたび、香りと温かさが重なり、心地よさを保ちながら深いリラックスへ。
+          </p>
+        </div>
+      </div>
+      <div class="why__item">
+        <div class="why__number">03</div>
+        <div>
+          <h3 class="why__item-title">倍音がととのいをブーストする、クールダウン</h3>
+          <p class="why__item-body">
+            ウィスキング後のクールダウンでは、チベットシンギングボウルの倍音がそっと響きます。思考が落ちていく、あの感覚。ぼーっとする時間をしっかり取り、"ととのい"を穏やかに深めます。
+          </p>
+        </div>
+      </div>
+      <div class="why__item">
+        <div class="why__number">04</div>
+        <div>
+          <h3 class="why__item-title">締めは酵素風呂。骨の髄まで温めて帰る</h3>
+          <p class="why__item-body">
+            ヌカリチュアルの"主役"は酵素風呂。体験の最後に据え、サウナとウィスキングで上がった深部体温をさらに押し上げます。足を踏み入れた瞬間の"あまりのふかふかさ"に驚く方が多く、芯まで温まって帰ってもらう設計です。
+          </p>
+        </div>
+      </div>
+      <div class="why__item">
+        <div class="why__number">05</div>
+        <div>
+          <h3 class="why__item-title">呼吸で、日常にも"戻り方"を持ち帰る</h3>
+          <p class="why__item-body">
+            呼吸は、自律神経に自分で働きかけられる数少ない入口です。希望される方には、体験の中で"整え方"を掴んでいただき、日常でも使える手触りを持ち帰れます。体験がその場で終わらず、日常にスイッチを残します。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     HIGHLIGHT — 疑似体験
+     ============================================ -->
+<section class="section-highlight">
+  <div class="container--wide">
+    <p class="section-label section-label--light">Scenes</p>
+    <h2 class="highlight__heading">
+      あなたが体験する、3つのシーン。
+    </h2>
+    <p class="highlight__intro">
+      言葉だけでは伝えきれない。けれど、少しだけ覗いてみてください。
+    </p>
+
+    <!-- Scene 1 -->
+    <div class="highlight__scene">
+      <div class="image-placeholder image-placeholder--medium" style="border-color: var(--color-border-dark);">
+        <span class="placeholder-note">推奨：酵素風呂に足を入れる瞬間、または酵素風呂の温かなぬかの質感が伝わるカット</span>
+      </div>
+      <div class="highlight__scene-text">
+        <h3 class="highlight__scene-title">酵素風呂に、足を踏み入れた瞬間。</h3>
+        <p class="highlight__scene-body">
+          一歩目の、あまりのふかふかさに驚く。<br>
+          発酵の力で温まったぬかが、身体をそっと包み込む。<br>
+          寝転ぶだけで、芯から温かさが広がっていく。<br>
+          これが、ヌカリチュアルの"締め"。<br>
+          骨の髄まで温まって帰る、最後の仕上げです。
+          <span class="voice">「寝転んでいるだけで毒素が抜ける感じがする」——体験者の言葉</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Scene 2 -->
+    <div class="highlight__scene">
+      <div class="image-placeholder image-placeholder--medium" style="border-color: var(--color-border-dark);">
+        <span class="placeholder-note">推奨：ウィスキング後のクールダウン、シンギングボウル、またはリラックスした表情のカット</span>
+      </div>
+      <div class="highlight__scene-text">
+        <h3 class="highlight__scene-title">ウィスキング後の、静けさ。</h3>
+        <p class="highlight__scene-body">
+          施術が終わると、ぼーっとする時間をしっかり取ります。<br>
+          チベットシンギングボウルの倍音がそっと響き、<br>
+          思考が——ゆっくりと——落ちていく。<br>
+          この時間に、"今までにないくらいぶっ飛んだ"と感じる方が少なくありません。
+          <span class="voice">「死ななくても天国が見えるんですね」——体験者の言葉</span>
+        </p>
+      </div>
+    </div>
+
+    <!-- Scene 3 -->
+    <div class="highlight__scene">
+      <div class="image-placeholder image-placeholder--medium" style="border-color: var(--color-border-dark);">
+        <span class="placeholder-note">推奨：スタッフとの歓談シーン、ウィスクの素材紹介、または施設内のインテリア・丹後の工芸品</span>
+      </div>
+      <div class="highlight__scene-text">
+        <h3 class="highlight__scene-title">"設計者の意図"を、聞ける時間。</h3>
+        <p class="highlight__scene-body">
+          クールダウン中、メニューの意図や背景をお話しします。<br>
+          なぜこの順番なのか。なぜこの素材なのか。<br>
+          温浴体験で"設計者の意図"を聞ける機会は、稀です。<br>
+          知的好奇心の強い方ほど、この時間を非日常として楽しまれます。
+          <span class="voice">「5万円の中の3万円くらいは、こういう説明に価値がある」——体験者の言葉</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     INCLUDES — 含まれるもの
+     ============================================ -->
+<section class="section-includes">
+  <div class="container--wide">
+    <div class="text-center">
+      <p class="section-label">Included</p>
+      <h2 class="includes__heading">4時間のフルコースに含まれるもの。</h2>
+    </div>
+    <div class="includes__grid">
+      <div class="includes__item">
+        <div class="includes__item-icon">♨</div>
+        <h3 class="includes__item-title">プレミアム酵素風呂</h3>
+        <p class="includes__item-body">体験の"主役"。発酵の力で芯まで温める</p>
+      </div>
+      <div class="includes__item">
+        <div class="includes__item-icon">🌿</div>
+        <h3 class="includes__item-title">ウィスキング</h3>
+        <p class="includes__item-body">有資格スタッフが地産地消の季節ウィスクで施術</p>
+      </div>
+      <div class="includes__item">
+        <div class="includes__item-icon">🔒</div>
+        <h3 class="includes__item-title">プライベートサウナ 2室貸切</h3>
+        <p class="includes__item-body">「のこせっと」「イーフレスサー」を完全貸切</p>
+      </div>
+      <div class="includes__item">
+        <div class="includes__item-icon">🫁</div>
+        <h3 class="includes__item-title">呼吸セッション</h3>
+        <p class="includes__item-body">日常にも持ち帰れる自律神経の調整法（希望者）</p>
+      </div>
+      <div class="includes__item">
+        <div class="includes__item-icon">🧭</div>
+        <h3 class="includes__item-title">サウナ入り方アテンド</h3>
+        <p class="includes__item-body">他施設でも使えるTips込みのプロガイド</p>
+      </div>
+      <div class="includes__item">
+        <div class="includes__item-icon">🍵</div>
+        <h3 class="includes__item-title">ドリンク・軽食・アメニティ</h3>
+        <p class="includes__item-body">水着もご用意。手ぶらでお越しください</p>
+      </div>
+    </div>
+    <p class="includes__not text-center">※ しっかりした食事・宿泊・送迎は含まれません。</p>
+  </div>
+</section>
+
+<!-- ============================================
+     FLOW — 当日の流れ
+     ============================================ -->
+<section class="section-flow">
+  <div class="container">
+    <p class="section-label">The Flow</p>
+    <h2 class="flow__heading">当日の流れ。</h2>
+    <p class="flow__intro">
+      約4時間のフルコース。固定コンテンツ（ウィスキング）と、お客様の状態・希望に応じたコンテンツを組み合わせ、当日の状態に合わせて最適化します。
+    </p>
+    <div class="flow__timeline">
+      <div class="flow__step">
+        <h3 class="flow__step-title">ご到着・ウェルカムドリンク</h3>
+        <p class="flow__step-body">
+          本日の内容をご説明しながら、ゆっくりとお迎えします。体験への期待と安心を、ここで整えます。
+        </p>
+      </div>
+      <div class="flow__step">
+        <h3 class="flow__step-title">呼吸セッション（希望者）</h3>
+        <p class="flow__step-body">
+          現在の呼吸の状態を確認し、リラックスするための基本の呼吸法をお伝えします。日常に持ち帰れるスキルです。
+        </p>
+      </div>
+      <div class="flow__step">
+        <h3 class="flow__step-title">サウナ導入・湯船</h3>
+        <p class="flow__step-body">
+          プライベートサウナ室へご案内。体を慣らしながら、温浴の世界に入っていきます。
+        </p>
+      </div>
+      <div class="flow__step">
+        <h3 class="flow__step-title">ウィスキング</h3>
+        <p class="flow__step-body">
+          京丹後の地産地消ウィスクで、有資格スタッフが施術。心地よいまま、効率的に深く温まります。お連れ様がいる場合は交代で進行。
+        </p>
+      </div>
+      <div class="flow__step">
+        <h3 class="flow__step-title">クールダウン・歓談</h3>
+        <p class="flow__step-body">
+          シンギングボウルの倍音でととのいをブースト。メニューの意図や背景をお話しする、知的好奇心が満たされる時間。
+        </p>
+      </div>
+      <div class="flow__step">
+        <h3 class="flow__step-title">酵素風呂（締め）</h3>
+        <p class="flow__step-body">
+          ヌカリチュアルの主役。発酵の力で体の芯まで温めます。希望に応じて2回入浴や水シャワーの調整も可能です。
+        </p>
+      </div>
+      <div class="flow__step">
+        <h3 class="flow__step-title">クロージング</h3>
+        <p class="flow__step-body">
+          体験全体を振り返りながら、余韻をお持ち帰りいただきます。
+        </p>
+      </div>
+    </div>
+    <div class="flow__note">
+      ※ 当日の体調や状態に合わせて内容を調整できます。セミオーダーで最適化するため、事前のオンライン面談で目的と状態をお聞きします。
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     IMAGE BREAK 3
+     ============================================ -->
+<div class="image-placeholder image-placeholder--large" style="border-radius: 0; border-left: none; border-right: none;">
+  <span class="placeholder-note">推奨：体験後のリラックスした表情、または施設の落ち着いた内装カット</span>
+</div>
+
+<!-- ============================================
+     VOICES — 体験者の声
+     ============================================ -->
+<section class="section-voices">
+  <div class="container--wide">
+    <div class="text-center">
+      <p class="section-label section-label--light">Voices</p>
+      <h2 class="voices__heading">体験された方の言葉。</h2>
+    </div>
+    <div class="voices__grid">
+      <div class="voice-card">
+        <p class="voice-card__quote">
+          10時間、死んだように熟睡できました。
+        </p>
+        <p class="voice-card__meta">30代男性・リピーター</p>
+      </div>
+      <div class="voice-card">
+        <p class="voice-card__quote">
+          様々な配慮と拘りとそれを裏付けするストーリーがあり、まるでフレンチのコースのような素晴らしい温浴体験でした。
+        </p>
+        <p class="voice-card__meta">40代男性・サウナ施設経営者</p>
+      </div>
+      <div class="voice-card">
+        <p class="voice-card__quote">
+          サウナは「汗をかきに行くもの」だと思ってたのが、「楽しむ」というカタチに変わりました。いつもより寝れました。
+        </p>
+        <p class="voice-card__meta">50代男性</p>
+      </div>
+      <div class="voice-card">
+        <p class="voice-card__quote">
+          ウィスキングがまじで"昇天"。自分の魂が抜けた。ヨーロッパのディスティネーションスパに匹敵する体験。
+        </p>
+        <p class="voice-card__meta">40代男性・地方創生専門家</p>
+      </div>
+      <div class="voice-card">
+        <p class="voice-card__quote">
+          気持ちよさの足し算ではなく掛け算。相乗効果で発明だ！次は人を変えてまた来たい。泊りで。
+        </p>
+        <p class="voice-card__meta">40代男性・整形外科医</p>
+      </div>
+      <div class="voice-card">
+        <p class="voice-card__quote">
+          いつも水風呂が冷たくてつらかったが、案内してもらいながら入ったら「あまり冷たく感じなくてよかった」。
+        </p>
+        <p class="voice-card__meta">50代男性</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     COMPARE — 差別化
+     ============================================ -->
+<section class="section-compare">
+  <div class="container--wide">
+    <div class="text-center">
+      <p class="section-label">Why nukaritual</p>
+      <h2 class="compare__heading">
+        他の温浴体験とは、何が違うのか。
+      </h2>
+    </div>
+    <div class="compare__table-wrap">
+      <table class="compare__table">
+        <thead>
+          <tr>
+            <th></th>
+            <th>一般的な温浴体験</th>
+            <th>ヌカリチュアル</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>体験の設計</th>
+            <td>自分で選んで進める<br>（アラカルト）</td>
+            <td>プロが順番・負荷・休憩まで設計<br>（フルコース）</td>
+          </tr>
+          <tr>
+            <th>到達点</th>
+            <td>気持ちいい、が頭打ちになりやすい</td>
+            <td>一人では届かない"完全オフ"を目指す</td>
+          </tr>
+          <tr>
+            <th>持ち帰り</th>
+            <td>その場で終わる体験</td>
+            <td>呼吸法で日常のスイッチを持ち帰れる</td>
+          </tr>
+          <tr>
+            <th>組み合わせ</th>
+            <td>単体メニューの寄せ集め</td>
+            <td>ウィスキング×酵素風呂×貸切サウナの希少な組み合わせ</td>
+          </tr>
+          <tr>
+            <th>裏付け</th>
+            <td>—</td>
+            <td>現役医師が経営・監修。受賞・学術大賞の実績</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     TRUST — 信頼の根拠
+     ============================================ -->
+<section class="section-trust">
+  <div class="container--wide">
+    <div class="text-center">
+      <p class="section-label">Credentials</p>
+      <h2 class="trust__heading">信頼の根拠。</h2>
+    </div>
+    <div class="trust__grid">
+      <div class="trust__item">
+        <p class="trust__item-label">AWARD</p>
+        <h3 class="trust__item-title">サウナシュラン 2023<br>受賞</h3>
+        <p class="trust__item-body">日本のサウナ施設を評価する権威あるランキングに選出</p>
+      </div>
+      <div class="trust__item">
+        <p class="trust__item-label">ACADEMIC</p>
+        <h3 class="trust__item-title">日本サウナ学会<br>学術大賞 2024</h3>
+        <p class="trust__item-body">酵素風呂に関する研究発表で大賞を受賞</p>
+      </div>
+      <div class="trust__item">
+        <p class="trust__item-label">MEDICAL</p>
+        <h3 class="trust__item-title">現役医師が<br>経営・監修</h3>
+        <p class="trust__item-body">オーナーが現役の医師。安全と信頼の土台</p>
+      </div>
+    </div>
+    <div class="trust__media">
+      <p class="trust__media-label">MEDIA</p>
+      <div class="trust__media-logos">
+        <span>Discover Japan</span>
+        <span>|</span>
+        <span>VOGUE</span>
+        <span>|</span>
+        <span>ANA機内誌「翼の王国」</span>
+        <span>|</span>
+        <span>サウナを愛でたい</span>
+        <span>|</span>
+        <span>サ道 ショートムービー</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     PRICE — 価格
+     ============================================ -->
+<section class="section-price">
+  <div class="container">
+    <div class="text-center">
+      <p class="section-label">Price</p>
+      <h2 class="price__heading">料金について。</h2>
+    </div>
+    <div class="price__card">
+      <p class="price__amount">¥50,000 <span>（税別）/ 1名</span></p>
+      <p class="price__tax">税込 ¥55,000</p>
+      <ul class="price__details">
+        <li>1日1組限定</li>
+        <li>最大3名まで</li>
+        <li>所要時間 約4時間（前後含め約5時間の確保を推奨）</li>
+      </ul>
+      <p class="price__payment">
+        事前カード決済 / 現地決済（現金可）対応<br>
+        領収書発行可
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     CTA — 導線
+     ============================================ -->
+<section class="section-cta" id="cta-section">
+  <div class="container text-center">
+    <p class="section-label section-label--light">Next Step</p>
+    <h2 class="cta__heading">
+      まずは「事前コンディション設計」へ。
+    </h2>
+    <p class="cta__body">
+      ヌカリチュアルは、効率よく手短に済ませる体験ではありません。<br>
+      本当に切り替えたい方のために、事前に目的と状態を擦り合わせ、<br>
+      当日の内容をセミオーダーで最適化します。
+    </p>
+    <div class="cta__steps">
+      <div class="cta__step">
+        <p class="cta__step-number">1</p>
+        <p class="cta__step-title">Lステップ登録</p>
+        <p class="cta__step-body">体験の詳細と事前リクエストフォームをお届け</p>
+      </div>
+      <div class="cta__step">
+        <p class="cta__step-number">2</p>
+        <p class="cta__step-title">オンライン面談</p>
+        <p class="cta__step-body">目的と状態を擦り合わせ、最適なプランをご提案</p>
+      </div>
+      <div class="cta__step">
+        <p class="cta__step-number">3</p>
+        <p class="cta__step-title">ご予約</p>
+        <p class="cta__step-body">納得いただいた上で、日程を確定</p>
+      </div>
+    </div>
+    <a href="#" class="cta-button cta-button--filled">Lステップで詳細を受け取る</a>
+    <p class="cta-note cta-note--light">登録後、オンライン面談のご案内をお送りします</p>
+  </div>
+</section>
+
+<!-- ============================================
+     FAQ
+     ============================================ -->
+<section class="section-faq">
+  <div class="container">
+    <p class="section-label">FAQ</p>
+    <h2 class="faq__heading">よくあるご質問。</h2>
+
+    <div class="faq__item">
+      <div class="faq__q">高くないですか？</div>
+      <p class="faq__a">
+        ただのサウナ利用ではありません。4時間つきっきりで、あなたの目的にフルコミットするフルコース体験です。終わった後に"高かった"ではなく、着想や経験を"財産"として持ち帰る前提の価格設計です。
+      </p>
+    </div>
+
+    <div class="faq__item">
+      <div class="faq__q">水風呂が苦手ですが大丈夫ですか？</div>
+      <p class="faq__a">
+        調整可能です。入り方のコーチングも行います。実際に「案内してもらいながら入ったら、あまり冷たく感じなくてよかった」というお声をいただいています。
+      </p>
+    </div>
+
+    <div class="faq__item">
+      <div class="faq__q">自分に合うか分かりません。</div>
+      <p class="faq__a">
+        事前のオンライン面談で、目的と状態を丁寧にお聞きします。その上で当日の内容をセミオーダーで組み替え、価値を感じていただけるようフルコミットで最適化します。
+      </p>
+    </div>
+
+    <div class="faq__item">
+      <div class="faq__q">遠いのですが。</div>
+      <p class="faq__a">
+        遠さ自体が、日常のスイッチを切る要素です。通知も連絡も思考も、移動距離があるほど一旦途切れます。変革的な体験ほど、移動距離が価値になると考えています。
+      </p>
+    </div>
+
+    <div class="faq__item">
+      <div class="faq__q">どれくらい時間を見ればいいですか？</div>
+      <p class="faq__a">
+        体験自体は約4時間です。前後の時間も含めて約5時間の確保をおすすめします。
+      </p>
+    </div>
+
+    <div class="faq__item">
+      <div class="faq__q">夜遅い時間の予約はできますか？</div>
+      <p class="faq__a">
+        酵素風呂は発酵の都合で約15時間寝かせる必要があり、夜間は発酵時間として確保しています。開始は13時頃まで、最終終了は17時回が目安です。
+      </p>
+    </div>
+
+    <div class="faq__item">
+      <div class="faq__q">体調が不安です。</div>
+      <p class="faq__a">
+        体調に合わせて当日の内容を変更できます。飲酒後・発熱時はご利用をご遠慮ください。持病のある方、妊娠中の方は事前にご相談ください。オーナーは現役の医師です。
+      </p>
+    </div>
+
+    <div class="faq__item">
+      <div class="faq__q">キャンセルはできますか？</div>
+      <p class="faq__a">
+        2日前まで返金あり、前日50%、当日100%です。災害等で来訪不可の不可抗力の場合は、事前決済であっても返金いたします。
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================
+     CLOSING
+     ============================================ -->
+<section class="section-closing">
+  <div class="container text-center">
+    <div class="image-placeholder image-placeholder--medium" style="border-color: var(--color-border-dark); margin-bottom: 60px; border-radius: 4px;">
+      <span class="placeholder-note">推奨：京丹後の夕暮れ、または体験後の穏やかな空気感が伝わるカット</span>
+    </div>
+    <p class="closing__body">
+      高級な温浴体験は、世の中にいくつもあります。<br><br>
+      それでも、もしあなたに<em>"切り替えたい理由"</em>があるのなら。<br><br>
+      私たちは、4時間を使って、<br>
+      <em>その目的にフルコミットで伴走します。</em>
+    </p>
+    <a href="#cta-section" class="cta-button cta-button--filled">Lステップで詳細を受け取る</a>
+    <p class="cta-note cta-note--light" style="margin-top: 14px;">Lステップ登録後、オンライン面談のご案内をお届けします</p>
+  </div>
+</section>
+
+<!-- ============================================
+     FOOTER
+     ============================================ -->
+<footer class="site-footer">
+  <div class="container">
+    <p>nukaritual — by <a href="#">ぬかとゆげ</a>　|　京都府京丹後市</p>
+    <p style="margin-top: 8px; font-size: 0.65rem;">※ 本ページに記載の体験内容は、効果を保証するものではありません。感じ方には個人差があります。</p>
+  </div>
+</footer>
+
+</body>
+</html>
